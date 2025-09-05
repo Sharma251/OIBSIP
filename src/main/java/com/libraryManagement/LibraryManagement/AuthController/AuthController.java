@@ -25,6 +25,11 @@ public class AuthController {
     // Hardcode server port to 8081 to match application.properties
     private final int serverPort = 8081;
 
+    @GetMapping("/")
+    public String rootRedirect() {
+        return "redirect:/login";
+    }
+
     @GetMapping("/login")
     public String loginPage() {
         return "login"; // login.jsp

@@ -4,7 +4,7 @@
 <html>
 <head>
 <meta charset="UTF-8">
-	<title>Admin Dashboard | LMS</title>
+	<title>Admin Dashboard</title>
 	<link rel="stylesheet" href="/adminDashboard.css" />
 </head>
 <body>
@@ -13,8 +13,6 @@
 		<nav>
 			<a href="/admin/adminDashboard">Home</a>
 			<a href="/books">Books</a>
-			<!-- <a href="/books/add">Add Book</a>
-			<a href="/books/deletedBooks">Deleted Books</a>  -->
 			<a href="/admin/issuedBooks">Issued Books</a>
 			<a href="/admin/reports">Reports</a>
 			<form method="get" action="/logout" class="inline"><button type="submit">Logout</button></form>

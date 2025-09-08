@@ -52,24 +52,27 @@ tbody td {
 }
 td .btn.sm {
     margin-right: 6px;
-    display: inline-block;
+    display: inline-flex;      
+    justify-content: center;
+	min-width: 100px;
 }
 
-/* Keep actions inline */
 .table-actions {
     display: flex;
-    gap: 8px;          /* space between buttons */
+    gap: 8px;          
     align-items: center;
 }
 
-/* Inline form */
 .table-actions form {
-    display: inline;   /* make form inline */
-    margin: 0;         /* remove default spacing */
+    display: inline;   
+    margin: 0;         
 }
 
 .btn.sm {
     padding: 6px 14px;
+    display: inline-flex;      
+    justify-content: center;
+	min-width: 100px;
     border-radius: 6px;
     font-size: 13px;
     border: 1px solid transparent;
@@ -77,9 +80,8 @@ td .btn.sm {
     transition: 0.2s;
 }
 
-.btn.cold {
-    background: #2563eb;        /* blue */
-    color: #fff;
+.btn.sm.cold {
+    background: #2563eb;       
     border-color: #2563eb;
 }
 .btn.cold:hover {
@@ -87,8 +89,8 @@ td .btn.sm {
     border-color: #1d4ed8;
 }
 .btn.mid {
-    background: #1d4ed8;        /* blue */
-    color: #fff;
+    background: #1d4ed8;        
+    color: #fff; 
     border-color: #1d4ed8;
 }
 .btn.mid:hover {
@@ -96,7 +98,7 @@ td .btn.sm {
     border-color:#2563eb;
 }
 .btn.warn {
-    background: #ef4444;        /* red */
+    background: #ef4444;        
     color: #fff;
     border-color: #ef4444;
     transition: 0.2s;
